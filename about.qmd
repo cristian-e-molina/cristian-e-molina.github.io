@@ -2,8 +2,14 @@
 title: "About"
 ---
 
-About this site
+Education
 
-```{r}
-1 + 1
-```
+University of Toronto, since Fall 2025
+
+Ph.D. student, Ecology and Evolutionary Biology
+
+University of Chicago, 2019-2023
+
+B.S. Biological Sciences (concentration in Ecology and Evolution), summa cum laude
+
+B.A. Gender and Sexuality Studies with Honors

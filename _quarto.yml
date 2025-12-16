@@ -3,20 +3,21 @@ project:
   output-dir: docs
 
 website:
-  title: "cristian-e-molina.github.io"
+  title: "Cristian Molina"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - research.qmd
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - sandstone
     css: styles.css
     toc: true
+    page-layout: full
 
 
 

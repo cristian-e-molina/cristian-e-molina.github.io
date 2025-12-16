@@ -1,11 +1,28 @@
 ---
-title: "cristian-e-molina.github.io"
+title: "Cristian Molina"
+image: media/headshot.jpg
+toc: false
+about: 
+  template: trestles
+  image-shape: rectangle
+  image-width: 17em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/cristian-molina-2a701429a/
+      target: _blank
+    - icon: brands bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/cristian-molina.bsky.social
+      target: _blank
+    - icon: brands google-scholar
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=uam2YdoAAAAJ&hl=en&oi=ao
+      target: _blank
+    - icon: envelope
+      text: Email
+      href: mailto:cristian.molina@mail.utoronto.ca
+      
+    
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+Hey! My name is Cristian Molina and I am a first-year PhD student in Ecology and Evolutionary Biology at the University of Toronto.

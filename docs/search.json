@@ -1,16 +1,23 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "cristian-e-molina.github.io",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Broadly, I am interested in the ecology and evolution of plant-animal interactions and am particularly fascinated by mutualisms. Mutualisms describe interactions between species in which both receive a benefit. For instance, pollinators often receive nectar in exchange for the pollination services they provide to flowering plants. It is estimated that every organism on Earth engages in at least one mutualism, while many engage in multiple mutualisms throughout their lives.\nAnts in particular are iconic mutualists. Their high abundance and near-global distribution (excepting only ANT-arctica) mean that so many species depend on them scurrying around in their ecosystems. Ants have repeatedly evolved to be mutualists of plants, providing key services like seed dispersal, nutrient exchange, protection against herbivores, and even pollination. Some ant species engage in agriculture, feeding beds of fungus for their own nutrition, or even tend aphids like livestock. These small insects often have big impacts, and studying their interactions\nMy research focuses on plants called myrmecophytes (literally, “ant-plants”), which have evolved particularly intimate interactions with ant colonies. In Central America, swollen-thorn acacias (genus Vachellia) produce hollow spines to host aggressive colonies of Pseudomyrmex ants. The ants patrol the plant for herbivores and may even create large clearings around their hosts to eliminate competition from other plants. Remarkably, these ants are fueled entirely by their hosts—worker ants consume plant sugars from extrafloral nectaries and harvest protein-rich Beltian bodies for their larvae."
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Education\nUniversity of Toronto, since Fall 2025\nPh.D. student, Ecology and Evolutionary Biology\nUniversity of Chicago, 2019-2023\nB.S. Biological Sciences (concentration in Ecology and Evolution), summa cum laude\nB.A. Gender and Sexuality Studies with Honors"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cristian Molina",
+    "section": "",
+    "text": "Hey! My name is Cristian Molina and I am a first-year PhD student in Ecology and Evolutionary Biology at the University of Toronto."
   }
 ]

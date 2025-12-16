@@ -1,0 +1,10 @@
+---
+title: "Research"
+format: html
+---
+
+Broadly, I am interested in the ecology and evolution of plant-animal interactions and am particularly fascinated by mutualisms. Mutualisms describe interactions between species in which both receive a benefit. For instance, pollinators often receive nectar in exchange for the pollination services they provide to flowering plants. It is estimated that every organism on Earth engages in at least one mutualism, while many engage in multiple mutualisms throughout their lives.
+
+Ants in particular are iconic mutualists. Their high abundance and near-global distribution (excepting only ANT-arctica) mean that so many species depend on them scurrying around in their ecosystems. Ants have repeatedly evolved to be mutualists of plants, providing key services like seed dispersal, nutrient exchange, protection against herbivores, and even pollination. Some ant species engage in agriculture, feeding beds of fungus for their own nutrition, or even tend aphids like livestock. These small insects often have big impacts, and studying their interactions 
+
+My research focuses on plants called myrmecophytes (literally, “ant-plants”), which have evolved particularly intimate interactions with ant colonies. In Central America, swollen-thorn acacias (genus Vachellia) produce hollow spines to host aggressive colonies of Pseudomyrmex ants. The ants patrol the plant for herbivores and may even create large clearings around their hosts to eliminate competition from other plants. Remarkably, these ants are fueled entirely by their hosts—worker ants consume plant sugars from extrafloral nectaries and harvest protein-rich Beltian bodies for their larvae.
